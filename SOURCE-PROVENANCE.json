@@ -1,0 +1,8 @@
+{
+  "schema": "philcst.guided-setup-source.v1",
+  "helper_main_commit": "4063100b23baae5f50a939dd10d775bc1b1a4904",
+  "runtime_version": "0.1.0-d6.4-dev.ecc499bd0d7a",
+  "runtime_source_sha256": "ecc499bd0d7af5ef1309f5db7cd3e2eaac7f2c4fb7241fdc2135790428cf810e",
+  "runtime_published_source_commit": "04b9b7b54835bb3b3513be009e1e12e1ed4d6f91",
+  "source_note": "This parentless source tree contains only the new setup/helper/tests. The unchanged original D6 runtime source is in the prior release frozen source bundle. No historical database/backup tree is inherited."
+}

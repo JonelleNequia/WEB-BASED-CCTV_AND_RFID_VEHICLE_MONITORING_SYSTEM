@@ -1,0 +1,23 @@
+name: Windows guided setup checks (manual)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-fixtures:
+    runs-on: windows-2022
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Native Windows PowerShell 5.1 fixtures and frozen runtime checks
+        shell: powershell
+        run: |
+          & powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File tests/windows/setup-native.tests.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Native Windows fixture checks failed' }
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: windows-guided-native-checks
+          path: ${{ runner.temp }}/philcst-guided-evidence/*
+          if-no-files-found: warn
+          retention-days: 14
