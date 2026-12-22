@@ -49,6 +49,19 @@ or another institutionally approved channel, then extract outside the target roo
 
 ## Windows main server — acceptance procedure
 
+Use the [complete guided Windows bundle](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/releases/tag/windows-guided-setup-2026.12.22.1) for the
+no-command testing flow: **Extract All**, open `PHILCST-Windows-Setup`, double-click
+**Install PHILCST.cmd**, and follow the administrator/testing/HTTPS consent prompts.
+The exact original server ZIP is included and found automatically; no PowerShell
+typing or fingerprint copying is required. [Windows quickstart](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/releases/download/windows-guided-setup-2026.12.22.1/WINDOWS-QUICKSTART.md).
+
+This is an unsigned testing delivery update around the unchanged D6 runtime.
+[Hosted Windows PS5.1/runtime fixtures passed](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/actions/runs/50939191224),
+while interactive installation, UAC/SmartScreen, services/certificate/browser setup,
+clean offline target and reboot/hardware acceptance remain pending. Existing or
+incomplete installations are preserved and refused by the fresh helper. The
+command-line route below remains the administrator alternative.
+
 When a complete Windows ZIP has actually been built, verify it using
 `Get-FileHash -Algorithm SHA256`, extract it, then open built-in Windows PowerShell
 **as Administrator** in the extracted `PHILCST-VMS` directory:

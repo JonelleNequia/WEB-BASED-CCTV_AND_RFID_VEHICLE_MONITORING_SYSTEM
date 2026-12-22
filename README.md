@@ -12,7 +12,7 @@ complete package for the main server. Other PCs need only a browser helper.
 
 | Use | Platform | Direct download |
 | --- | --- | --- |
-| Main server — complete installation | Windows x64 | [Download for Windows x64](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/releases/download/v0.1.0-d6.4-dev.ecc499bd0d7a/PHILCST-VMS-0.1.0-d6.4-dev.ecc499bd0d7a-win64.zip) |
+| Main server — complete installation | Windows x64 | [Download for Windows x64](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/releases/download/windows-guided-setup-2026.12.22.1/PHILCST-Windows-Guided-Install-0.1.0-d6.4-dev.ecc499bd0d7a-4ba39157d643.zip) |
 | Main server — complete installation | Intel Mac | [Download for Intel Mac](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/releases/download/v0.1.0-d6.4-dev.ecc499bd0d7a/PHILCST-VMS-0.1.0-d6.4-dev.ecc499bd0d7a-macos-x86_64.tar.gz) |
 | Main server — complete installation | Apple Silicon Mac | [Download for Apple Silicon Mac](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/releases/download/v0.1.0-d6.4-dev.ecc499bd0d7a/PHILCST-VMS-0.1.0-d6.4-dev.ecc499bd0d7a-macos-arm64.tar.gz) |
 | Additional PC — browser connection helper | Connect another Windows PC | [Connect another Windows PC](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/releases/download/v0.1.0-d6.4-dev.ecc499bd0d7a/Connect-to-PHILCST-Windows-0.1.0-d6.4-dev.ecc499bd0d7a.zip) |
@@ -22,9 +22,23 @@ complete package for the main server. Other PCs need only a browser helper.
 [SHA-256 checksums](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/releases/download/v0.1.0-d6.4-dev.ecc499bd0d7a/SHA256SUMS) ·
 [Release details](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/releases/tag/v0.1.0-d6.4-dev.ecc499bd0d7a)
 
-Windows includes a complete ZIP, **no Setup EXE**. Macs use `Install.command`;
+Windows now has a **complete guided ZIP download**: choose **Extract All**, open
+`PHILCST-Windows-Setup`, then double-click **Install PHILCST.cmd**. The inner server
+ZIP is included and found automatically. No PowerShell typing or manual certificate
+fingerprint copying is part of this guided flow. Administrator permission and a
+separate HTTPS certificate consent remain required. Use a fresh test PC; existing
+installations are preserved and refused by the fresh helper.
+
+[Windows quickstart](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/releases/download/windows-guided-setup-2026.12.22.1/WINDOWS-QUICKSTART.md) ·
+[Guided bundle checksums](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/releases/download/windows-guided-setup-2026.12.22.1/SHA256SUMS) ·
+[Guided Windows release](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/releases/tag/windows-guided-setup-2026.12.22.1)
+
+This remains an unsigned **testing candidate**, with interactive installation,
+SmartScreen/browser trust, clean offline PC and reboot/hardware acceptance pending.
+The Windows download is a complete ZIP, **no Setup EXE**. [Windows hosted-runner
+PS5.1/runtime fixture checks passed](https://github.com/JonelleNequia/WEB-BASED-CCTV_AND_RFID_VEHICLE_MONITORING_SYSTEM/actions/runs/50939191224); this is not full installation acceptance. Macs use `Install.command`;
 Apple Silicon requires macOS15+, Intel macOS14+. Minimum-OS/native installation
-acceptance is pending. Packages are unsigned/ad-hoc; Windows/Intel runtime testing,
+acceptance is pending. Packages are unsigned/ad-hoc; Intel runtime execution and native installation,
 production update/transfer approvals and maintenance gates remain outstanding.
 GitHub's automatic **Source code** downloads are not complete offline installers.
 
