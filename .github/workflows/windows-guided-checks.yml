@@ -9,10 +9,17 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
-      - name: Native Windows PowerShell 5.1 fixtures and frozen runtime checks
+      - name: Native Windows PowerShell 5.1 platform fixtures
         shell: powershell
+        timeout-minutes: 5
         run: |
-          & powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File tests/windows/setup-native.tests.ps1
+          & powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File tests/windows/setup-native.tests.ps1 -Mode platform
+          if ($LASTEXITCODE -ne 0) { throw 'Native Windows fixture checks failed' }
+      - name: Exact D6 Windows package integrity and CPU runtime
+        shell: powershell
+        timeout-minutes: 20
+        run: |
+          & powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File tests/windows/setup-native.tests.ps1 -Mode runtime
           if ($LASTEXITCODE -ne 0) { throw 'Native Windows fixture checks failed' }
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
